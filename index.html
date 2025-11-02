@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tarjeta Digital Animada</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="wrap">
+
+    <div class="card-scene">
+      <div class="card" id="card">
+
+        <!-- Frente de la tarjeta -->
+        <div class="face front">
+          <div class="shine"></div>
+          <div class="particle-field" id="particleField"></div>
+
+          <div class="avatar">
+            <!-- Puedes reemplazar este SVG por una imagen real -->
+            <img src="imagenes/yosi1.jpeg" alt="Foto de perfil" />
+          </div>
+
+          <div class="title">¡Hola! Te mando una sorpresa</div>
+          <div class="subtitle">
+           Toca la tarjeta, abre una sonrisa y deja que los corazones bailen para ti 💃💗
+          </div>
+
+          <button class="cta" id="flipBtn" aria-expanded="false">Abrir tarjeta</button>
+        </div>
+
+        <!-- Reverso -->
+        <div class="face back">
+          <div class="message">
+            Hola mi personita favorita 💖,<br><br>
+           No sé si lo sabes, pero tu sonrisa debería ser patrimonio mundial 🌎 porque alegra todo a tu alrededor.
+           Contigo los días grises se pintan de colores, y las risas se vuelven mágicas.
+           Eres esa mezcla perfecta entre locura, ternura y encanto… ¡imposible no quererte! 😄❤️
+           ✨ Con todo mi cariño (y una sonrisa enorme),
+            Tu gran amigo que te quiere muchooooo. 💕
+
+          </div>
+
+          <div style="width:100%;display:flex;gap:8px;margin-top:16px;">
+            <button class="cta" id="sendBtn">Enviar felicitación</button>
+            <button class="cta" id="closeBtn">Cerrar</button>
+          </div>
+
+          <div class="signature">— De tu amigo - W</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Overlay de felicitación -->
+  <div class="overlay" id="overlay">
+    <div class="popup">
+      <h2>¡Felicitaciones!</h2>
+      <p>Felicitación enviada con éxito 🎉</p>
+      <button class="cta" id="closePopup">Cerrar</button>
+    </div>
+  </div>
+
+  <audio id="bgMusic" src="imagenes/audio1.mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
